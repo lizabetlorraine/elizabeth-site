@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Elizabeth L. Jones — Resume & Portfolio</title>
+  <style>
+    :root {
+      --bg0: #f8fafc;
+      --bg1: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --accent: #2563eb;
+      --card: #ffffff;
+      --chip: #f1f5f9;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg0); color: var(--ink); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 20px 18px 56px; }
+    header.nav { position: sticky; top: 0; z-index: 20; backdrop-filter: blur(8px);
+      background: color-mix(in oklab, var(--bg1) 70%, transparent); border-bottom: 1px solid var(--line); }
+    header.nav .row { height: 56px; display: flex; align-items: center; justify-content: space-between;
+      max-width: 1080px; margin: 0 auto; padding: 0 18px; }
+    .brand { font-weight: 600; }
+    .navlinks a { margin-left: 16px; font-size: .95rem; color: var(--muted); }
+    .navlinks a:hover { color: var(--ink); }
+    .hero { padding: 28px 0 10px; }
+    .hero .wrap { display: grid; gap: 20px; grid-template-columns: 1.2fr .8fr; align-items: center; }
+    @media (max-width: 900px) { .hero .wrap { grid-template-columns: 1fr; } }
+    .badge { display: inline-grid; place-items: center; width: 160px; height: 160px; border-radius: 22px;
+      background: var(--chip); color: var(--muted); font-size: 40px; font-weight: 700; }
+    h1 { margin: 0; font-size: 40px; letter-spacing: .2px; }
+    .lead { margin-top: 8px; color: var(--muted); font-size: 1.1rem; }
+    .cta { margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 12px;
+      background: var(--accent); color: white; font-weight: 600; }
+    .btn.secondary { background: var(--chip); color: var(--ink); border: 1px solid var(--line); font-weight: 500; }
+    .contactline { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; color: var(--muted); font-size: .95rem; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 18px; }
+    @media (min-width: 900px) { .grid { grid-template-columns: 1fr 1fr; } }
+    section { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; box-shadow: 0 6px 16px rgba(2,6,23,.06); }
+    h2 { margin: 0 0 8px; font-size: 1.25rem; }
+    .item { margin-top: 12px; }
+    .role { display: block; }
+    .jobtitle { margin: 0; font-size: 1.08rem; font-weight: 600; line-height: 1.25; }
+    .company { color: var(--muted); margin-top: 2px; }
+    .daterow { color: var(--muted); font-size: .92rem; margin-top: 2px; }
+    ul { margin: 8px 0 0 18px; }
+    li { margin: 6px 0; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+    .chips span { background: var(--chip); border: 1px solid var(--line); padding: 6px 10px; border-radius: 999px; font-size: .9rem; }
+    footer { text-align: center; color: var(--muted); margin-top: 18px; font-size: .9rem; }
+    @media print { header.nav, .btn { display: none !important; } body { background: white; } section { break-inside: avoid; } }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="row">
+      <div class="brand">Elizabeth L. Jones</div>
+      <nav class="navlinks">
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>Elizabeth L. Jones</h1>
+          <div class="lead">Customer service & operations specialist moving into data-driven analysis and process improvement.</div>
+          <div class="cta">
+            <a class="btn" href="#contact">Get in touch</a>
+            <a class="btn secondary" href="#" onclick="window.print()">Download résumé (PDF)</a>
+          </div>
+          <div class="contactline">
+            <span>📍 Remote • USA</span>
+            <a href="mailto:elizabethjones10@gmail.com">✉︎ elizabethjones10@gmail.com</a>
+            <a href="tel:+13157299607">☎︎ (315) 729-9607</a>
+            <a href="https://github.com/lizabetlorraine" target="_blank" rel="noreferrer">🐙 github.com/lizabetlorraine</a>
+          </div>
+        </div>
+        <div style="display:flex; justify-content:flex-end;">
+          <div class="badge">EJ</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="grid">
+      <section id="experience">
+        <h2>Experience</h2>
+
+        <div class="item">
+          <div class="role">
+            <h3 class="jobtitle">Customer Service Representative — All LOB</h3>
+            <div class="company">AmeriHealth Caritas</div>
+            <div class="daterow">Remote • Dec 2024 – Present</div>
+          </div>
+          <ul>
+            <li>Deliver exceptional customer service; educate members and de-escalate concerns with empathy.</li>
+            <li>Handle inbound calls on benefits, eligibility, PCP selection, wellness, and member concerns with focus on first-call resolution.</li>
+            <li>Maintain HIPAA-compliant documentation of member interactions per protocol.</li>
+            <li>Use multiple systems to research, document, and resolve member inquiries efficiently.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="role">
+            <h3 class="jobtitle">Seasonal Concessions Cashier</h3>
+            <div class="company">Syracuse University</div>
+            <div class="daterow">Syracuse, NY • Aug 2012 – Oct 2024</div>
+          </div>
+          <ul>
+            <li>Processed cash and credit transactions accurately in high-volume event environments.</li>
+            <li>Prepared and served food while providing friendly, efficient service to patrons.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="role">
+            <h3 class="jobtitle">Customer Service Associate</h3>
+            <div class="company">Babies R Us</div>
+            <div class="daterow">Syracuse, NY • Jul 2011 – Jun 2018</div>
+          </div>
+          <ul>
+            <li>Greeted customers, answered questions, and helped locate merchandise.</li>
+            <li>Shared product knowledge and promotions to support purchase decisions.</li>
+            <li>Resolved customer issues and ensured smooth departmental handoffs.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="role">
+            <h3 class="jobtitle">Corporate Actions, Depositary Receipts Intermediate Representative</h3>
+            <div class="company">BNY Mellon</div>
+            <div class="daterow">East Syracuse, NY • Jul 2019 – Sep 2021</div>
+          </div>
+          <ul>
+            <li>Processed payments and reconciled funds to internal balances; produced proofs for discrepancies.</li>
+            <li>Analyzed SWIFT messages from custodians; improved timeliness and integrity of reporting.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="role">
+            <h3 class="jobtitle">Corporate Trust, Securities Settlement Processor</h3>
+            <div class="company">BNY Mellon</div>
+            <div class="daterow">East Syracuse, NY • Jun 2018 – Jul 2019</div>
+          </div>
+          <ul>
+            <li>Monitored trade settlements and resolved account discrepancies for corporate trust clients.</li>
+            <li>Investigated and responded to internal stakeholder queries accurately and on time.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="role">
+            <h3 class="jobtitle">E‑Commerce Product Specialist</h3>
+            <div class="company">Breazy.com</div>
+            <div class="daterow">Remote/Brooklyn, NY • Mar 2018 – May 2018</div>
+          </div>
+          <ul>
+            <li>Wrote ~300-word product listings to improve SEO; entered product data in Shopify.</li>
+            <li>Coordinated with design and business teams to collect photography and product info.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="role">
+            <h3 class="jobtitle">Web Content Specialist</h3>
+            <div class="company">Raymour &amp; Flanigan</div>
+            <div class="daterow">Liverpool, NY • Dec 2015 – Mar 2018</div>
+          </div>
+          <ul>
+            <li>Created and edited product descriptions for online items using basic HTML.</li>
+            <li>Coordinated with buyers to ensure product accuracy; edited 200–400 photos per project.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="item">
+          <strong>Customer Service & Operations</strong>
+          <div class="chips">
+            <span>Customer Service</span><span>Conflict Resolution</span><span>Call Center Support</span>
+            <span>First Call Resolution</span><span>Adaptability</span><span>Empathetic Communication</span>
+            <span>Problem Solving</span><span>Critical Thinking</span>
+          </div>
+        </div>
+        <div class="item">
+          <strong>Technical</strong>
+          <div class="chips">
+            <span>MS Excel (VLOOKUP, Pivot Tables)</span><span>Data Entry</span>
+            <span>SQL</span><span>R (ggplot2, tidyverse, dplyr)</span>
+            <span>Python (Pandas, NumPy, MatPlotLib)</span><span>Google Apps Script</span><span>Looker</span>
+          </div>
+        </div>
+
+        <h2 id="projects" style="margin-top: 16px;">Projects</h2>
+        <div class="item">
+          <div class="role">
+            <h3 class="jobtitle"><a href="https://github.com/lizabetlorraine" target="_blank" rel="noreferrer">Thanksgiving Air Travel EDA</a></h3>
+            <div class="company">Data Analysis</div>
+            <div class="daterow">Exploratory analysis of Bureau of Transportation data to uncover holiday travel patterns.</div>
+          </div>
+          <ul>
+            <li>Visualized peak routes, delay patterns, and volume drivers for clear insight sharing.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="role">
+            <h3 class="jobtitle"><a href="https://github.com/lizabetlorraine" target="_blank" rel="noreferrer">Hotel Cancellation Analysis</a></h3>
+            <div class="company">Data Analysis</div>
+            <div class="daterow">Identified drivers of cancellations and proposed strategies to reduce churn.</div>
+          </div>
+          <ul>
+            <li>Packaged findings for stakeholders with concise charts and actionable takeaways.</li>
+          </ul>
+        </div>
+
+        <h2 id="education" style="margin-top:16px;">Education</h2>
+        <div class="item">
+          <div class="role">
+            <h3 class="jobtitle">Syracuse University</h3>
+            <div class="company">Syracuse, NY</div>
+            <div class="daterow">MS Applied Data Science — May 2024 • BA Linguistics, Minor Psychology — Aug 2015</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section id="contact" style="margin-top:16px;">
+      <div class="container" style="padding:0 18px 22px;">
+        <section style="background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; box-shadow: 0 6px 16px rgba(2,6,23,.06);">
+          <h2>Contact</h2>
+          <p>Open to roles in operations, customer experience, and analytics. Reach out for opportunities or collaborations.</p>
+          <div class="chips">
+            <a class="btn" href="mailto:elizabethjones10@gmail.com">Email me</a>
+            <a class="btn secondary" href="https://github.com/lizabetlorraine" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="btn secondary" href="#" onclick="window.print()">Save as PDF</a>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <footer>© <span id="year"></span> Elizabeth L. Jones</footer>
+  </div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
